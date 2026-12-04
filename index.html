@@ -415,6 +415,35 @@ section {
   color: var(--gold);
 }
 
+/* VIOLA DA GAMBA */
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 34px;
+}
+
+.video-card {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+.video-card video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.video-card figcaption {
+  padding: 16px 18px;
+  color: var(--soft);
+  font-size: 0.85rem;
+}
+
 /* CAMERAS */
 
 .camera-grid {
@@ -620,7 +649,8 @@ section {
 
   .grid3,
   .personal-grid,
-  .camera-grid {
+  .camera-grid,
+  .video-grid {
     grid-template-columns: 1fr;
   }
 
@@ -686,6 +716,7 @@ section {
       <a href="#phd">PhD</a>
       <a href="#experience">Experience</a>
       <a href="#life">Beyond physics</a>
+      <a href="#viola">Viola da gamba</a>
       <a href="#photography">Photos</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -701,7 +732,7 @@ section {
 
     <div class="hero-copy">
       <div class="eyebrow">
-        Particle physics · Pavia, Italy
+        Particle physics · Trieste, Italy
       </div>
 
       <h1>
@@ -716,10 +747,10 @@ section {
 
       <p>
         My academic interests lie in high-energy physics,
-        quantum field theory and Higgs phenomenology.
-        I use Monte Carlo simulations, jet substructure
-        and machine learning to explore signatures of
-        physics beyond the Standard Model.
+        quantum field theory, Higgs phenomenology and
+        top-quark physics. I use Monte Carlo simulations,
+        jet substructure and machine learning to explore
+        signatures of physics beyond the Standard Model.
       </p>
 
       <div class="actions">
@@ -873,47 +904,52 @@ section {
 
     <div>
       <div class="eyebrow">
-        Next chapter / Doctoral research
+        Now / Doctoral research
       </div>
 
-      <h2>The questions are still taking shape.</h2>
+      <h2>Top quarks, from quantum to precision.</h2>
 
       <p class="intro">
-        My next academic chapter is doctoral research.
-        The specific focus of my PhD is still to be
-        defined, and I am looking forward to seeing
-        where the questions lead.
+        I'm a PhD student in the ATLAS group in Udine,
+        working on top-quark physics in two complementary
+        directions.
       </p>
 
       <p class="muted">
-        I bring a background in high-energy physics,
-        Higgs phenomenology, Monte Carlo simulation
-        and machine learning.
+        <strong>Quantum observables.</strong> I analyse
+        top–antitop pairs to measure quantum observables
+        at the LHC, testing quantum-information concepts
+        in the highest-energy collisions we can produce.
       </p>
 
       <p class="muted">
-        Whatever direction the project takes, I hope
-        to keep working at the intersection of
-        fundamental ideas and the tools we use
-        to test them.
+        <strong>NNLO QCD reweighting for Run 3.</strong>
+        I'm working on a reweighting tool, part of ATLAS
+        internal software, that brings NNLO QCD corrections
+        to simulated samples for Run 3 analyses.
       </p>
 
       <div class="tagrow">
-        <span class="tag">Doctoral research</span>
-        <span class="tag">New questions</span>
-        <span class="tag">Work in progress</span>
+        <span class="tag">ATLAS</span>
+        <span class="tag">Top quark</span>
+        <span class="tag">tt̄ pairs</span>
+        <span class="tag">Quantum observables</span>
+        <span class="tag">NNLO QCD</span>
+        <span class="tag">Run 3</span>
       </div>
     </div>
 
     <aside class="statbox">
-      <div class="eyebrow">Work in progress</div>
+      <div class="eyebrow">The idea</div>
 
       <p class="quote">
-        New questions. New methods. A new chapter.
+        How quantum is the heaviest particle we know,
+        and how precisely can we predict it?
       </p>
 
       <p class="muted">
-        Research topic to be announced once defined.
+        Two projects, one particle: new observables
+        and sharper theory predictions.
       </p>
     </aside>
 
@@ -937,6 +973,19 @@ section {
     </p>
 
     <div class="timeline">
+
+      <div class="timeline-row">
+        <time>2026 – now</time>
+        <div>
+          <h3>PhD in Physics · ATLAS group, Udine</h3>
+
+          <p>
+            Top-quark physics: quantum observables in
+            top–antitop pairs and NNLO QCD reweighting
+            for Run 3.
+          </p>
+        </div>
+      </div>
 
       <div class="timeline-row">
         <time>2026</time>
@@ -1181,13 +1230,59 @@ section {
   </div>
 </section>
 
+<!-- VIOLA DA GAMBA -->
+
+<section id="viola">
+  <div class="wrap">
+
+    <div class="eyebrow">04 / Viola da gamba</div>
+
+    <div class="section-head">
+      <h2>A voice made of strings.</h2>
+
+      <p>
+        I heard the viola da gamba at a concert in 2019
+        and couldn't stop thinking about it. Its sound
+        reminds me, almost physically, of the human voice.
+      </p>
+    </div>
+
+    <div class="video-grid">
+
+      <figure class="video-card">
+        <video controls preload="metadata" poster="video-1-poster.jpg">
+          <source src="video-1.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>
+          <span class="gallery-title">Video title 1</span>
+          Short description.
+        </figcaption>
+      </figure>
+
+      <figure class="video-card">
+        <video controls preload="metadata" poster="video-2-poster.jpg">
+          <source src="video-2.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>
+          <span class="gallery-title">Video title 2</span>
+          Short description.
+        </figcaption>
+      </figure>
+
+    </div>
+
+  </div>
+</section>
+
 <!-- PHOTOGRAPHY -->
 
 <section id="photography">
   <div class="wrap">
 
     <div class="eyebrow">
-      04 / Through my lens
+      05 / Through my lens
     </div>
 
     <div class="section-head">
@@ -1332,7 +1427,7 @@ section {
   <div class="wrap">
 
     <div class="eyebrow">
-      05 / Get in touch
+      06 / Get in touch
     </div>
 
     <h2>
